@@ -2038,7 +2038,4 @@ textarea.form-input::-webkit-resizer { display: none; }
   text-decoration: none !important;
 }
 
-/* inline text links (About, Experience) */
-.inline-link { display: inline; color: var(--orange-yellow-crayola); }
-.inline-link:hover { text-decoration: underline; }
 .timeline-item .timeline-text + .timeline-text { margin-top: 8px; }
